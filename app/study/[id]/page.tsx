@@ -25,14 +25,14 @@ export default function StudyPage() {
 
         if (!response.ok) {
           const data = await response.json()
-          throw new Error(data.error || 'Failed to create session')
+          throw new Error(data.error || 'Error al crear la sesión')
         }
 
         const data = await response.json()
         setSessionToken(data.sessionToken)
         setShareCode(data.shareCode)
       } catch (err) {
-        setError(err instanceof Error ? err.message : 'Failed to initialize')
+        setError(err instanceof Error ? err.message : 'Error al inicializar')
       } finally {
         setIsLoading(false)
       }
@@ -53,7 +53,7 @@ export default function StudyPage() {
       <div className="min-h-screen flex items-center justify-center bg-gray-50">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
-          <p className="text-gray-600">Preparing your study session...</p>
+          <p className="text-gray-600">Preparando tu sesión de estudio...</p>
         </div>
       </div>
     )
@@ -68,7 +68,7 @@ export default function StudyPage() {
             href="/"
             className="inline-block px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700"
           >
-            Back to Home
+            Volver al Inicio
           </a>
         </div>
       </div>
@@ -82,8 +82,8 @@ export default function StudyPage() {
         <div className="max-w-6xl mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <div>
-              <h1 className="text-2xl font-bold text-gray-900">Study Session</h1>
-              <p className="text-sm text-gray-600">Ask questions about your material</p>
+              <h1 className="text-2xl font-bold text-gray-900">Sesión de Estudio</h1>
+              <p className="text-sm text-gray-600">Haz preguntas sobre tu material</p>
             </div>
 
             {/* Share Section */}
@@ -95,12 +95,12 @@ export default function StudyPage() {
                 {isCopied ? (
                   <>
                     <Check className="h-4 w-4" />
-                    Copied!
+                    ¡Copiado!
                   </>
                 ) : (
                   <>
                     <Share2 className="h-4 w-4" />
-                    Share Link
+                    Compartir Enlace
                   </>
                 )}
               </button>
@@ -124,13 +124,13 @@ export default function StudyPage() {
             <div className="bg-white rounded-lg shadow p-6">
               <h3 className="font-semibold text-gray-900 mb-4 flex items-center gap-2">
                 <Share2 className="h-5 w-5 text-blue-600" />
-                Share This Study
+                Compartir Este Estudio
               </h3>
               <p className="text-sm text-gray-600 mb-4">
-                Share this material with your classmates. They can study and ask questions too.
+                Comparte este material con tus compañeros. Ellos también pueden estudiar y hacer preguntas.
               </p>
               <div className="space-y-2">
-                <p className="text-xs text-gray-500">Share Code:</p>
+                <p className="text-xs text-gray-500">Código de Compartición:</p>
                 <div className="flex gap-2">
                   <input
                     type="text"

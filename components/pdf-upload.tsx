@@ -39,7 +39,7 @@ export function PDFUpload({ onSuccess }: PDFUploadProps) {
 
   const handleFile = async (file: File) => {
     if (!file.type.includes('pdf')) {
-      setError('Please upload a PDF file')
+      setError('Por favor carga un archivo PDF')
       return
     }
 
@@ -57,13 +57,13 @@ export function PDFUpload({ onSuccess }: PDFUploadProps) {
 
       if (!response.ok) {
         const data = await response.json()
-        throw new Error(data.error || 'Upload failed')
+        throw new Error(data.error || 'Error al cargar')
       }
 
       const data = await response.json()
       onSuccess({ pdfId: data.pdfId, fileName: data.fileName })
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Upload failed')
+      setError(err instanceof Error ? err.message : 'Error al cargar')
     } finally {
       setIsLoading(false)
     }
@@ -83,10 +83,10 @@ export function PDFUpload({ onSuccess }: PDFUploadProps) {
       >
         <Upload className="mx-auto h-12 w-12 text-gray-400 mb-4" />
         <p className="text-lg font-medium text-gray-900 mb-2">
-          Drop your PDF here or click to select
+          Arrastra tu PDF aquí o haz clic para seleccionar
         </p>
         <p className="text-sm text-gray-600 mb-4">
-          Maximum file size: 50MB
+          Tamaño máximo: 50MB
         </p>
         <input
           type="file"
@@ -100,7 +100,7 @@ export function PDFUpload({ onSuccess }: PDFUploadProps) {
           htmlFor="pdf-input"
           className="inline-block px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 transition-colors cursor-pointer disabled:opacity-50"
         >
-          {isLoading ? 'Uploading...' : 'Select PDF'}
+          {isLoading ? 'Cargando...' : 'Seleccionar PDF'}
         </label>
       </div>
 

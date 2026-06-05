@@ -21,7 +21,7 @@ export default function HomePage() {
             <h1 className="text-2xl font-bold text-gray-900">Escuelita</h1>
           </div>
           <p className="text-sm text-gray-600">
-            Collaborative Study Platform
+            Plataforma Colaborativa de Estudio
           </p>
         </div>
       </header>
@@ -30,35 +30,35 @@ export default function HomePage() {
         {/* Hero Section */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Study Smarter with Your Class
+            Estudia Más Inteligentemente con tu Clase
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-2xl mx-auto">
-            Upload your study materials, ask questions using AI-powered learning assistant, and share with classmates instantly.
+            Carga tus materiales de estudio, haz preguntas con un asistente IA y comparte con tus compañeros al instante.
           </p>
 
           {/* Features Grid */}
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             <div className="bg-white rounded-lg shadow-sm p-6 border-l-4 border-blue-600">
               <Upload className="h-8 w-8 text-blue-600 mx-auto mb-4" />
-              <h3 className="font-semibold text-gray-900 mb-2">Upload PDFs</h3>
+              <h3 className="font-semibold text-gray-900 mb-2">Subir PDFs</h3>
               <p className="text-sm text-gray-600">
-                Upload any PDF document from your course
+                Carga cualquier documento PDF de tu curso
               </p>
             </div>
             <div className="bg-white rounded-lg shadow-sm p-6 border-l-4 border-blue-600">
               <Zap className="h-8 w-8 text-blue-600 mx-auto mb-4" />
               <h3 className="font-semibold text-gray-900 mb-2">
-                AI Tutor
+                Tutor IA
               </h3>
               <p className="text-sm text-gray-600">
-                Ask questions and get instant explanations
+                Haz preguntas y obtén explicaciones instantáneas
               </p>
             </div>
             <div className="bg-white rounded-lg shadow-sm p-6 border-l-4 border-blue-600">
               <Share2 className="h-8 w-8 text-blue-600 mx-auto mb-4" />
-              <h3 className="font-semibold text-gray-900 mb-2">Share</h3>
+              <h3 className="font-semibold text-gray-900 mb-2">Compartir</h3>
               <p className="text-sm text-gray-600">
-                Share study materials with classmates easily
+                Comparte materiales con tus compañeros fácilmente
               </p>
             </div>
           </div>
@@ -67,7 +67,7 @@ export default function HomePage() {
         {/* Upload Section */}
         <div className="bg-white rounded-lg shadow-lg p-8 mb-8">
           <h3 className="text-2xl font-bold text-gray-900 mb-6">
-            {uploadedPDF ? '✓ PDF Uploaded Successfully!' : 'Upload Your Study Material'}
+            {uploadedPDF ? '✓ ¡PDF Cargado Exitosamente!' : 'Carga tu Material de Estudio'}
           </h3>
           
           {!uploadedPDF ? (
@@ -83,7 +83,7 @@ export default function HomePage() {
                   {uploadedPDF.fileName}
                 </p>
                 <p className="text-sm text-green-600">
-                  Ready to study! Click the button below to start learning.
+                  ¡Listo para estudiar! Haz clic abajo para comenzar a aprender.
                 </p>
               </div>
               <div className="flex gap-4">
@@ -91,13 +91,13 @@ export default function HomePage() {
                   href={`/study/${uploadedPDF.pdfId}`}
                   className="flex-1 px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition-colors text-center"
                 >
-                  Start Studying
+                  Comenzar a Estudiar
                 </Link>
                 <button
                   onClick={() => setUploadedPDF(null)}
                   className="flex-1 px-6 py-3 border border-gray-300 text-gray-700 rounded-lg font-semibold hover:bg-gray-50 transition-colors"
                 >
-                  Upload Another
+                  Cargar Otro PDF
                 </button>
               </div>
             </div>
@@ -108,37 +108,37 @@ export default function HomePage() {
         <div className="grid md:grid-cols-2 gap-8">
           <div className="bg-white rounded-lg shadow p-6">
             <h3 className="text-lg font-bold text-gray-900 mb-4">
-              How It Works
+              Cómo Funciona
             </h3>
             <ol className="space-y-3 text-sm text-gray-600">
               <li className="flex gap-3">
                 <span className="font-bold text-blue-600">1</span>
-                <span>Upload your PDF study material</span>
+                <span>Carga tu material de estudio en PDF</span>
               </li>
               <li className="flex gap-3">
                 <span className="font-bold text-blue-600">2</span>
-                <span>Ask questions in natural language</span>
+                <span>Haz preguntas en lenguaje natural</span>
               </li>
               <li className="flex gap-3">
                 <span className="font-bold text-blue-600">3</span>
-                <span>Get instant AI-powered explanations</span>
+                <span>Obtén explicaciones basadas en IA instantáneamente</span>
               </li>
               <li className="flex gap-3">
                 <span className="font-bold text-blue-600">4</span>
-                <span>Share the study link with classmates</span>
+                <span>Comparte el enlace de estudio con compañeros</span>
               </li>
             </ol>
           </div>
           <div className="bg-white rounded-lg shadow p-6">
             <h3 className="text-lg font-bold text-gray-900 mb-4">
-              Perfect For
+              Perfecto Para
             </h3>
             <ul className="space-y-2 text-sm text-gray-600">
-              <li>📚 Class lecture notes and slides</li>
-              <li>📖 Textbook chapters and excerpts</li>
-              <li>✏️ Study guides and exam prep</li>
-              <li>🎓 Research papers and articles</li>
-              <li>📑 Any educational PDF material</li>
+              <li>📚 Apuntes de clase y presentaciones</li>
+              <li>📖 Capítulos de libros de texto y extractos</li>
+              <li>✏️ Guías de estudio y preparación para exámenes</li>
+              <li>🎓 Artículos de investigación</li>
+              <li>📑 Cualquier material educativo en PDF</li>
             </ul>
           </div>
         </div>
