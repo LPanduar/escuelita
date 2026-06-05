@@ -10,8 +10,8 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: 'Escuelita - Collaborative Study Platform',
+  description: 'Upload, study, and share PDF study materials with your classmates. AI-powered learning assistant for better understanding.',
   generator: 'v0.app',
   icons: {
     icon: [
